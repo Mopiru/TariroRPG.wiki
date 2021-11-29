@@ -5,13 +5,13 @@ Dans cette liste sont decrit tout les plugins qui on servis ou qui serve au bon 
 
 
 
-1. ### _Citizens_
+### _Citizens_
 en cour d'utilisation
 version: 2.0.28-b2394
 
 lien vers le plugin: https://dev.bukkit.org/projects/citizens
 
-2. ### _dtlTraders_
+### _dtlTraders_
 en cour d'utilisation
 version: 6.4.5
 
