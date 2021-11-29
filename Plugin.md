@@ -5,68 +5,68 @@ Dans cette liste sont decrit tout les plugins qui on servis ou qui serve au bon 
 
 
 
-### _Citizens en cour d'utilisation_
-
+### _Citizens_
+en cour d'utilisation
 version: 2.0.28-b2394
 
 lien vers le plugin: https://dev.bukkit.org/projects/citizens
 
-### _dtlTraders   en cour d'utilisation_
-
+### _dtlTraders_
+en cour d'utilisation
 version: 6.4.5
 
 lien vers le plugin: https://www.spigotmc.org/resources/dtltraders.35890/
 
-### _Dynmap   en cour d'utilisation_
-
+### _Dynmap_
+en cour d'utilisation
 version: 3.2.1
 
 lien vers le plugin: https://www.spigotmc.org/resources/dynmap.274/
 
-### _EssentialsX   en cour d'utilisation_
-
+### _EssentialsX_
+en cour d'utilisation
 version: 2.19.0
 
 lien vers le plugin: https://www.spigotmc.org/resources/essentialsx.9089/
 
-### _Economy Bank   en cour d'utilisation_
-
+### _Economy Bank_
+en cour d'utilisation
 version: 1.16.4
 
 lien vers le plugin: https://www.spigotmc.org/resources/economy-bank.7674/
 
-### _MythicMobs   en cour d'utilisation_
-
+### _MythicMobs_
+en cour d'utilisation
 version: 4.13.0
 
 lien vers le plugin: https://github.com/BerndiVader/MythicMobsQuestsModule
 
-### _Npc Destination   en cour d'utilisation_
-
+### _Npc Destination_
+en cour d'utilisation
 version: 2.6.5
 
 lien vers le plugin: https://www.spigotmc.org/resources/npcdestinations-create-living-npcs.13863/
 
-### _Quests   en cour d'utilisation_
-
+### _Quests_
+en cour d'utilisation
 version: 4.1.1
 
 lien vers le plugin: https://pikamug.gitbook.io/quests/
 
-### _Vault   en cour d'utilisation_
-
+### _Vault_
+en cour d'utilisation
 version: 1.7.3
 
 lien vers le plugin: https://github.com/MilkBowl/Vault/
 
-### _WorldEdit   en cour d'utilisation_
-
+### _WorldEdit_
+en cour d'utilisation
 version: 7.2.7
 
 lien vers le plugin: https://dev.bukkit.org/projects/worldedit
 
-### _Worldguard   pas utilisé_
-
+### _Worldguard_
+pas utilisé
 version: 7.0.6
 
 lien vers le plugin: https://dev.bukkit.org/projects/worldguard
