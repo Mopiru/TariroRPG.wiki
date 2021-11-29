@@ -23,6 +23,12 @@ version: 3.2.1
 
 lien vers le plugin: https://www.spigotmc.org/resources/dynmap.274/
 
+### _Dynmap Essentials_
+en cour d'utilisation
+version: 0.91
+
+lien vers le plugin: https://dev.bukkit.org/projects/dynmap-essentials
+
 ### _EssentialsX_
 en cour d'utilisation
 version: 2.19.0
@@ -70,6 +76,12 @@ pas utilisé
 version: 7.0.6
 
 lien vers le plugin: https://dev.bukkit.org/projects/worldguard
+
+### _Essentials Warp Gui_
+pas utilisé
+version: 2.3
+
+lien vers le plugin: https://www.spigotmc.org/resources/essentials-warp-gui-opensource.13571/
 
 
 
