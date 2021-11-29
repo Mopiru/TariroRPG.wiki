@@ -1,4 +1,4 @@
-# Descritpion des plugins avec des liens utiles
+## Descritpion des plugins avec des liens utiles
 
 
 Dans cette liste sont decrit tout les plugins qui on servis ou qui serve au bon fonctionnement du serveur.
@@ -52,4 +52,26 @@ lien vers le plugin: https://www.spigotmc.org/resources/npcdestinations-create-l
 version: 4.1.1
 
 lien vers le plugin: https://pikamug.gitbook.io/quests/
+
+### _Vault   en cour d'utilisation_
+
+version: 1.7.3
+
+lien vers le plugin: https://github.com/MilkBowl/Vault/
+
+### _WorldEdit   en cour d'utilisation_
+
+version: 7.2.7
+
+lien vers le plugin: https://dev.bukkit.org/projects/worldedit
+
+### _Worldguard   pas utilisé_
+
+version: 7.0.6
+
+lien vers le plugin: https://dev.bukkit.org/projects/worldguard
+
+
+
+
 
