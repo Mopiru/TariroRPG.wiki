@@ -2,7 +2,7 @@
 
 ## Arme commune
 
-### épée commune
+### Epée commune
 
 Nom: Epée commune
 
@@ -18,9 +18,9 @@ Enchantement: None
 
 Attribute:
 
-* ATTACK_SPEED : 0.5
+* ATTACK_SPEED : -2.5
 
-* ATTACK_DAMMAGE : 5
+* ATTACK_DAMMAGE : 10
 
 Activator:
 
@@ -43,13 +43,40 @@ Cette hache est légère et rapide!
 
 Enchantement: None
 
+Attribute:
+
+* ATTACK_SPEED : 1
+
+* ATTACK_DAMMAGE : 5
+
 Activator:
 
 * Cooldown: 60s
 
 * Activator: All_click
 
-* Commands: Regain health 1
+* Commands: SPEED 2 10
+
+### Arc commun
+
+Nom: Arc commun
+
+Marterial: BOW
+
+Glow: True
+
+Lore: Cet arc commun a été fabriqué dans l'enceinte de Néré.
+Cette arc est précis et robuste!
+
+Enchantement: None
+
+Activator:
+
+* Cooldown: 60s
+
+* Activator: All_click
+
+* Commands: SPEED 2 10
 
 ## Arme rare
 
