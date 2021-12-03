@@ -10,7 +10,7 @@ Marterial: WOODEN_SWORD
 
 Glow: True
 
-Lore: Cette épée est une épée unique forgé à Néré.
+Lore: Cette épée commune a été forgé dans l'enceinte de Néré.
 
 Cette épée est lourde mais feras beaucoup de dégat!
 
@@ -38,7 +38,7 @@ Marterial: WOODEN_AXE
 
 Glow: True
 
-Lore: Cette épée est une épée unique forgé à Néré.
+Lore: Cette hache commune a été forgé dans l'enceinte de Néré.
 Cette hache est légère et rapide!
 
 Enchantement: None
