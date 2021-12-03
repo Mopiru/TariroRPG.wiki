@@ -11,7 +11,35 @@ Marterial: WOODEN_SWORD
 Glow: True
 
 Lore: Cette épée est une épée unique forgé à Néré.
-Elle a pour espoire de devenir la plus grande épée de Tariro!
+
+Cette épée est lourde mais feras beaucoup de dégat!
+
+Enchantement: None
+
+Attribute:
+
+* ATTACK_SPEED : 0.5
+
+* ATTACK_DAMMAGE : 5
+
+Activator:
+
+* Cooldown: 60s
+
+* Activator: All_click
+
+* Commands: Regain health 1
+
+### Hache commune
+
+Nom: Hache commune
+
+Marterial: WOODEN_AXE
+
+Glow: True
+
+Lore: Cette épée est une épée unique forgé à Néré.
+Cette hache est légère et rapide!
 
 Enchantement: None
 
@@ -22,8 +50,6 @@ Activator:
 * Activator: All_click
 
 * Commands: Regain health 1
-
-
 
 ## Arme rare
 
