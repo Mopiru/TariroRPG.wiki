@@ -55,7 +55,7 @@ Activator:
 
 * Activator: All_click
 
-* Commands: SPEED 2 10
+* Commands: DAMMAGE 2 10
 
 ### Arc commun
 
