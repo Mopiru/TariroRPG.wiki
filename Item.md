@@ -55,7 +55,7 @@ Activator:
 
 * Activator: All_click
 
-* Commands: DAMMAGE 2 10
+* Commands: effect give @p minecraft:strenght 10
 
 ### Arc commun
 
@@ -76,7 +76,7 @@ Activator:
 
 * Activator: All_click
 
-* Commands: SPEED 2 10
+* Commands: effect give @p minecraft:speed 10
 
 ## Arme rare
 
