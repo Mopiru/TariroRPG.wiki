@@ -6,7 +6,7 @@ _**id NPC de départ:**_ 100
 
 _**Phrase de départ:**_
 
-Bonjour Nérien! Tu as fait le bon choix en choississant la grandeur de Néré. Mais cela ne va pas sans grande résponsabilité! Tu va devoir montrer ta superiorité seul en repoussant t'es limite. Pour t'aider dans cette quête va voir Merok au marché il devrait avoir ce qu'il te faut. Prend ce bon pour qu'il te l'offre!
+Bonjour Nérien! Tu as fait le bon choix en choississant la grandeur de Néré. Tu va devoir montrer ta superiorité seul en repoussant t'es limite. Pour t'aider dans cette quête il te faut une arme.Va voir Merok au marché il devrait avoir ce qu'il te faut. Prend ce bon pour qu'il te l'offre!
 
 _**Prérequis:**_
 
