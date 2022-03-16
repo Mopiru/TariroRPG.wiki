@@ -10,7 +10,7 @@
 
 ## Chasseur
 
-###Quête Level 1
+### Quête Level 1
 
 But de la quête: Tué un nombre d'une espèce d'une race de mob (cf doc Mob).
 
