@@ -196,7 +196,7 @@ Amener un colis à trois personne (5000 blocks)
 
 Trouver deux lieux grâce à des indications
 
-Trouvé le bon mot de passe donné par une personne
+Trouver le bon mot de passe donné par une personne
 
 ### Du niveaux métier 80 - 100:
 
@@ -204,8 +204,68 @@ Amener un colis à trois personne (15000 blocks)
 
 Trouver trois lieux grâce à des indications
 
-Trouvé le bon mot de passe donné parmis trois personne
+Trouver le bon mot de passe donné parmis trois personne
 
 ## Chimiste
 
+### Du niveaux métier 0 - 10:
 
+Bouteille en verre +
+Sceau d'eau +
+Feuille d'arbre =
+Craft une potion basique
+
+### Du niveaux métier 10 - 30:
+
+Bouteille en verre +
+Sceau d'eau +
+Petite d'or +
+Pomme =
+Craft une potion Acide
+
+Craft une potion basique
+
+### Du niveaux métier 30 - 50:
+
+Bouteille en verre +
+Sceau d'eau +
+Poudre d'os +
+Redstone =
+Craft de la poudre D'ilaras
+
+Craft une potion Acide
+
+Craft une potion basique
+
+### Du niveaux métier 50 - 80:
+
+Bouteille en verre +
+Sceau d'eau +
+Diamant +
+Racine de plante +
+Poudre de magie =
+Craft une potion de magie
+
+Craft de la poudre D'ilaras
+
+Craft une potion Acide
+
+Craft une potion basique
+
+### Du niveaux métier 80 - 100:
+
+Bouteille en verre +
+Sceau d'eau +
+Blé +
+Canne à sucre +
+Silex +
+Cisaille =
+Craft de la levure
+
+Craft une potion de magie
+
+Craft de la poudre D'ilaras
+
+Craft une potion Acide
+
+Craft une potion basique
