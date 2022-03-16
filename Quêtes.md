@@ -107,5 +107,61 @@ Water Melon + Cactus + Betterave = Alcol de pastèque
  
 ## Abatteur
 ## Crafteur
+
+### Du niveaux métier 0 - 10:
+
+4 bois +
+6 batons +
+1 Concentré de toile =
+Construire une station de reparation
+
+### Du niveaux métier 10 - 30:
+
+20 Pierre +
+10 Argile +
+5 Poudre de Goblin +
+1 Flame D'igniter =
+Construire un four à Pain
+Construire une station de reparation
+
+
+### Du niveaux métier 30 - 50:
+
+20 Livres +
+10 Concentré de toile +
+3 Sang de Piban +
+32 Bois +
+1 Diamant =
+Construire une table de savoir
+Construire un four à Pain
+Construire une station de reparation
+
+
+### Du niveaux métier 50 - 80:
+
+3 Lingot de fer +
+5 Pépites d'or +
+3 Blocks de verres +
+2 Silex d'igniter +
+2 Concentré de toile =
+Construire un décanteur
+Construire une table de savoir
+Construire un four à Pain
+Construire une station de reparation
+
+### Du niveaux métier 80 - 100:
+
+10 Block de fer +
+20 Flame d'igniter +
+5 Esprit de fantome +
+3 Jue de pastèque +
+2 Map +
+6 Reste de magie =
+Construire une forge
+Construire un décanteur
+Construire une table de savoir
+Construire un four à Pain
+Construire une station de reparation
+
 ## Chimiste
 ## Pisteur
