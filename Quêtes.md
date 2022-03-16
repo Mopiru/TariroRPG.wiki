@@ -36,6 +36,25 @@ But de la quête: Tué un nombre d'une espèce d'une race de mob (cf doc Mob).
 30 mobs de niveau 5 + 30 mobs de niveau 4
 
 ## Excavateur
+
+But de la quête:  Miner des ressources qui vont respawn avec MMOcore dans une caverne custom.
+
+### Du niveaux métier 0 - 10:
+30 charbons
+
+### Du niveaux métier 10 - 30:
+10 Fer + 30 Charbons
+
+### Du niveaux métier 30 - 50:
+20 Fer + 20 Redstone + 10 Lapis
+
+### Du niveaux métier 50 - 80:
+30 Fer + 20 lapis + 10 Diamants
+
+### Du niveaux métier 80 - 100:
+20 Diamant + 10 Lapis + 5 Emeraude
+
+
 ## Paysant
 ## Abatteur
 ## Crafteur
