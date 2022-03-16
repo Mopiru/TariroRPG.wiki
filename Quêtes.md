@@ -4,8 +4,6 @@
 # Liste des quêtes Simba
 
 
-# Liste des quêtes commune
-
 # Liste des quêtes métier
 
 Le but des quêtes de métier est principalement de gagné de l'expérience de profession ainsi que de l'argent.
@@ -56,6 +54,57 @@ But de la quête:  Miner des ressources qui vont respawn avec MMOcore dans une c
 
 
 ## Paysant
+
+### Du niveaux métier 0 - 10:
+
+Ramasser du blé -> avec MMOitem transformé le blé en farine.
+Ajouter de l'eau -> Pâte à pain.
+
+### Du niveaux métier 10 - 30:
+
+Ramasser du blé -> avec MMOitem transformé le blé en farine.
+Ajouter de l'eau -> Pâte à pain.
+Ajouter flame d'igniter -> Pain frai
+
+### Du niveaux métier 30 - 50:
+
+Ramasser du blé -> avec MMOitem transformé le blé en farine.
+Ajouter de l'eau -> Pâte à pain.
+Ajouter flame d'igniter -> Pain frai
+
+Ramasser du blé -> avec MMOitem transformé le blé en farine.
+Ajouter de l'eau -> Pâte à pain.
+Ajouter carotte -> Pâte à cake.
+Ajouter flame d'igniter -> Cake frai
+
+### Du niveaux métier 50 - 80:
+
+Ramasser du blé -> avec MMOitem transformé le blé en farine.
+Ajouter de l'eau -> Pâte à pain.
+Ajouter flame d'igniter -> Pain frai
+
+Ramasser du blé -> avec MMOitem transformé le blé en farine.
+Ajouter de l'eau -> Pâte à pain.
+Ajouter carotte -> Pâte à cake.
+Ajouter flame d'igniter -> Cake frai
+
+Pomme de terre + Cacao + Canne à sucre -> Sirop de pomme de terre
+
+### Du niveaux métier 80 - 100:
+
+Ramasser du blé -> avec MMOitem transformé le blé en farine.
+Ajouter de l'eau -> Pâte à pain.
+Ajouter flame d'igniter -> Pain frai
+
+Ramasser du blé -> avec MMOitem transformé le blé en farine.
+Ajouter de l'eau -> Pâte à pain.
+Ajouter carotte -> Pâte à cake.
+Ajouter flame d'igniter -> Cake frai
+
+Pomme de terre + Cacao + Canne à sucre -> Sirop de pomme de terre
+
+Water Melon + Cactus + Betterave = Alcol de pastèque
+ 
 ## Abatteur
 ## Crafteur
 ## Chimiste
