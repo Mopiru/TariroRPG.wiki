@@ -105,7 +105,6 @@ Pomme de terre + Cacao + Canne à sucre -> Sirop de pomme de terre
 
 Water Melon + Cactus + Betterave = Alcol de pastèque
  
-## Abatteur
 ## Crafteur
 
 ### Du niveaux métier 0 - 10:
@@ -122,6 +121,7 @@ Construire une station de reparation
 5 Poudre de Goblin +
 1 Flame D'igniter =
 Construire un four à Pain
+
 Construire une station de reparation
 
 
@@ -133,7 +133,9 @@ Construire une station de reparation
 32 Bois +
 1 Diamant =
 Construire une table de savoir
+
 Construire un four à Pain
+
 Construire une station de reparation
 
 
@@ -145,8 +147,11 @@ Construire une station de reparation
 2 Silex d'igniter +
 2 Concentré de toile =
 Construire un décanteur
+
 Construire une table de savoir
+
 Construire un four à Pain
+
 Construire une station de reparation
 
 ### Du niveaux métier 80 - 100:
@@ -158,10 +163,49 @@ Construire une station de reparation
 2 Map +
 6 Reste de magie =
 Construire une forge
+
 Construire un décanteur
+
 Construire une table de savoir
+
 Construire un four à Pain
+
 Construire une station de reparation
 
-## Chimiste
 ## Pisteur
+
+### Du niveaux métier 0 - 10:
+
+Amener un colis à une personne (300 blocks)
+
+### Du niveaux métier 10 - 30:
+
+Amener un colis à deux personne (600 blocks)
+
+Trouver un lieux grâce à des indications
+
+### Du niveaux métier 30 - 50:
+
+Amener un colis à trois personne (2000 blocks)
+
+Trouver deux lieux grâce à des indications
+
+### Du niveaux métier 50 - 80:
+
+Amener un colis à trois personne (5000 blocks)
+
+Trouver deux lieux grâce à des indications
+
+Trouvé le bon mot de passe donné par une personne
+
+### Du niveaux métier 80 - 100:
+
+Amener un colis à trois personne (15000 blocks)
+
+Trouver trois lieux grâce à des indications
+
+Trouvé le bon mot de passe donné parmis trois personne
+
+## Chimiste
+
+
