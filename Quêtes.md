@@ -14,6 +14,8 @@ Les quête de métier reste sensiblement les même pour chaque métier, les vari
 
 Toutes les quêtes de métier peuvent être refaite autan de fois que voulue.
 
+Les quêtes métier sont disponible avec les PNJ correspondant à leur métier, il sont reconnaissable par des Holograms.
+
 ## Chasseur
 
 But de la quête: Tué un nombre d'une espèce d'une race de mob (cf doc Mob).
@@ -32,9 +34,6 @@ But de la quête: Tué un nombre d'une espèce d'une race de mob (cf doc Mob).
 
 ### Du niveaux métier 80 - 100:
 30 mobs de niveau 5 + 30 mobs de niveau 4
-
-
-Pnj: 1 chasseur qui donne toute les quêtes chasseurs
 
 ## Excavateur
 ## Paysant
