@@ -53,7 +53,7 @@ But de la quête:  Miner des ressources qui vont respawn avec MMOcore dans une c
 20 Diamant + 10 Lapis + 5 Emeraude
 
 
-## Paysant
+## Paysan
 
 ### Du niveaux métier 0 - 10:
 
