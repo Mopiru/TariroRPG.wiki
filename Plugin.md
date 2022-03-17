@@ -35,12 +35,6 @@ version: 2.19.0
 
 lien vers le plugin: https://www.spigotmc.org/resources/essentialsx.9089/
 
-### _Economy Bank_
-en cour d'utilisation
-version: 1.16.4
-
-lien vers le plugin: https://www.spigotmc.org/resources/economy-bank.7674/
-
 ### _MythicMobs_
 en cour d'utilisation
 version: 4.13.0
@@ -53,11 +47,6 @@ version: 2.6.5
 
 lien vers le plugin: https://www.spigotmc.org/resources/npcdestinations-create-living-npcs.13863/
 
-### _Quests_
-en cour d'utilisation
-version: 4.1.1
-
-lien vers le plugin: https://pikamug.gitbook.io/quests/
 
 ### _Vault_
 en cour d'utilisation
