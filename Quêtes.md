@@ -101,7 +101,7 @@ Ajouter de l'eau -> Pâte à pain.
 Ajouter carotte -> Pâte à cake.
 Ajouter flame d'igniter -> Cake frai
 
-Pomme de terre + Cacao + Canne à sucre -> Sirop de pomme de terre
+Pomme de terre + Cacao + Canne à sucre -> Pate coup faim
 
 Water Melon + Cactus + Betterave = Alcol de pastèque
  
