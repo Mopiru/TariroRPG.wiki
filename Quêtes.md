@@ -269,3 +269,56 @@ Craft de la poudre D'ilaras
 Craft une potion Acide
 
 Craft une potion basique
+
+
+## Forgeron
+
+### Du niveaux métier 0 - 10:
+
+Faire fondre 30 lingot de cuivre
+
+Faire fondre 20 lingot de fer
+
+### Du niveaux métier 10 - 30:
+
+Faire fondre 40 lingot de cuivre
+
+Faire fondre 30 lingot de fer
+
+Faire fondre 20 lingot d'or
+
+### Du niveaux métier 30 - 50:
+
+Faire fondre 50 lingot de cuivre
+
+Faire fondre 40 lingot de fer
+
+Faire fondre 30 lingot d'or
+
+Assembler 20 lingot de redstone 
+
+### Du niveaux métier 50 - 80:
+
+Faire fondre 60 lingot de cuivre
+
+Faire fondre 50 lingot de fer
+
+Faire fondre 40 lingot d'or
+
+Assembler 30 lingot de redstone
+
+Assembler 20 lingot de lapis
+
+### Du niveaux métier 80 - 100:
+
+Faire fondre 70 lingot de cuivre
+
+Faire fondre 60 lingot de fer
+
+Faire fondre 50 lingot d'or
+
+Assembler 40 lingot de redstone
+
+Assembler 30 lingot de lapis
+
+Tailler 20 diamant
