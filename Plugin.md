@@ -7,13 +7,19 @@ Dans cette liste sont decrit tout les plugins qui on servis ou qui serve au bon 
 
 ### _Citizens_
 en cour d'utilisation
-version: 2.0.28-b2394
+version: 2.0.9-b2509
 
-lien vers le plugin: https://dev.bukkit.org/projects/citizens
+### _BlockCommand_
+en cour d'utilisation
+version: 2.0.9-b2509
+
+### _BetonQuest_
+en cour d'utilisation
+version: 2.0.9-b2509
 
 ### _dtlTraders_
 en cour d'utilisation
-version: 6.4.5
+version: 6.4.12
 
 lien vers le plugin: https://www.spigotmc.org/resources/dtltraders.35890/
 
@@ -28,6 +34,10 @@ en cour d'utilisation
 version: 0.91
 
 lien vers le plugin: https://dev.bukkit.org/projects/dynmap-essentials
+
+### _EssentialsXChat_
+en cour d'utilisation
+version: 2.19.0
 
 ### _EssentialsX_
 en cour d'utilisation
@@ -72,7 +82,38 @@ version: 2.3
 
 lien vers le plugin: https://www.spigotmc.org/resources/essentials-warp-gui-opensource.13571/
 
+### _Essentials Warp Gui_
+en cour d'utilisation
 
+### _EffectLib_
+en cour d'utilisation
+
+### _LibDisguise_
+en cour d'utilisation
+
+### _MmoCore_
+en cour d'utilisation
+
+### _MmoItem_
+en cour d'utilisation
+
+### _MythicLib_
+en cour d'utilisation
+
+### _MythicsMob_
+en cour d'utilisation
+
+### _NpcDestination_
+en cour d'utilisation
+
+### _PlaceHolderApi_
+en cour d'utilisation
+
+### _ProtocolLib_
+en cour d'utilisation
+
+### _WarpGui_
+en cour d'utilisation
 
 
 
